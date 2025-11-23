@@ -1,0 +1,200 @@
+#------------------------------------------------------------
+#
+# Basic Synthesis Script (TCL format)
+#                                  
+# Revision History                
+#   1/15/03  : Author Shane T. Gehring - from class example
+#   2/09/07  : Author Zhengtao Yu      - from class example
+#   12/14/07 : Author Ravi Jenkal      - updated to 180 nm & tcl
+#
+#------------------------------------------------------------
+#---------------------------------------------------------
+# Read in Verilog file and map (synthesize) onto a generic
+# library.
+# MAKE SURE THAT YOU CORRECT ALL WARNINGS THAT APPEAR
+# during the execution of the read command are fixed 
+# or understood to have no impact.
+# ALSO CHECK your latch/flip-flop list for unintended 
+# latches                                            
+#---------------------------------------------------------
+read_verilog -rtl $::env(RTL_FILES)
+Error: Required argument 'file_list' was not found (CMD-007)
+read_sverilog -rtl $::env(RTL_SV_FILES)
+Loading db file '/mnt/coe/workspace/ece/ece720-common/tech/nangate/NangateOpenCellLibrary_PDKv1_2_v2008_10/liberty/520/NangateOpenCellLibrary_PDKv1_2_v2008_10_slow_nldm.db'
+Loading db file '/mnt/apps/public/COE/synopsys_apps/syn/T-2022.03-SP4/libraries/syn/dw_foundation.sldb'
+Loading db file '/mnt/apps/public/COE/synopsys_apps/syn/T-2022.03-SP4/libraries/syn/gtech.db'
+Loading db file '/mnt/apps/public/COE/synopsys_apps/syn/T-2022.03-SP4/libraries/syn/standard.sldb'
+  Loading link library 'NangateOpenCellLibrary_PDKv1_2_v2008_10_slow_nldm'
+  Loading link library 'gtech'
+Loading sverilog file '/mnt/ncsudrive/k/kgowris2/HW6/rtl/dut.sv'
+Running PRESTO HDLC
+Compiling source file /mnt/ncsudrive/k/kgowris2/HW6/rtl/dut.sv
+Opening include file /mnt/ncsudrive/k/kgowris2/HW6/rtl/common/common.vh
+Warning: Could not open default SVF file /mnt/ncsudrive/k/kgowris2/HW6/synthesis/svf/default.svf for writing.
+
+Statistics for case statements in always block at line 131 in file
+	'/mnt/ncsudrive/k/kgowris2/HW6/rtl/dut.sv'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           133            |     no/auto      |
+===============================================
+
+Statistics for case statements in always block at line 521 in file
+	'/mnt/ncsudrive/k/kgowris2/HW6/rtl/dut.sv'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           527            |     no/auto      |
+===============================================
+
+Statistics for case statements in always block at line 535 in file
+	'/mnt/ncsudrive/k/kgowris2/HW6/rtl/dut.sv'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           540            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 561 in file
+	'/mnt/ncsudrive/k/kgowris2/HW6/rtl/dut.sv'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           567            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 576 in file
+	'/mnt/ncsudrive/k/kgowris2/HW6/rtl/dut.sv'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           582            |    auto/auto     |
+===============================================
+
+Inferred memory devices in process
+	in routine MyDesign line 131 in file
+		'/mnt/ncsudrive/k/kgowris2/HW6/rtl/dut.sv'.
+============================================================================
+|    Register Name     | Type  | Width | Bus | MB | AR | AS | SR | SS | ST |
+============================================================================
+| elem_counter_sig_reg | Latch |   2   |  Y  | N  | N  | N  | -  | -  | -  |
+| col_counter_sig_reg  | Latch |   2   |  Y  | N  | N  | N  | -  | -  | -  |
+| row_counter_sig_reg  | Latch |   2   |  Y  | N  | N  | N  | -  | -  | -  |
+|  r_address_sig_reg   | Latch |   2   |  Y  | N  | N  | N  | -  | -  | -  |
+|    next_state_reg    | Latch |   5   |  Y  | N  | N  | N  | -  | -  | -  |
+| i_address_signal_reg | Latch |   3   |  Y  | N  | N  | N  | -  | -  | -  |
+| w_address_signal_reg | Latch |   3   |  Y  | N  | N  | N  | -  | -  | -  |
+|  dimension_sig_reg   | Latch |   2   |  Y  | N  | N  | N  | -  | -  | -  |
+|   dut_ready_r_reg    | Latch |   1   |  N  | N  | N  | N  | -  | -  | -  |
+|     rwe_sig_reg      | Latch |   1   |  N  | N  | N  | N  | -  | -  | -  |
+|    accum_sig_reg     | Latch |   2   |  Y  | N  | N  | N  | -  | -  | -  |
+============================================================================
+
+Inferred memory devices in process
+	in routine MyDesign line 404 in file
+		'/mnt/ncsudrive/k/kgowris2/HW6/rtl/dut.sv'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|      state_reg      | Flip-flop |   5   |  Y  | N  | N  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine MyDesign line 411 in file
+		'/mnt/ncsudrive/k/kgowris2/HW6/rtl/dut.sv'.
+==================================================================================================
+|             Register Name              |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+==================================================================================================
+| dut__tb__sram_input_read_address_r_reg | Flip-flop |  16   |  Y  | N  | N  | N  | N  | N  | N  |
+==================================================================================================
+
+Inferred memory devices in process
+	in routine MyDesign line 432 in file
+		'/mnt/ncsudrive/k/kgowris2/HW6/rtl/dut.sv'.
+===================================================================================================
+|              Register Name              |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===================================================================================================
+| dut__tb__sram_weight_read_address_r_reg | Flip-flop |  16   |  Y  | N  | N  | N  | N  | N  | N  |
+===================================================================================================
+
+Inferred memory devices in process
+	in routine MyDesign line 449 in file
+		'/mnt/ncsudrive/k/kgowris2/HW6/rtl/dut.sv'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|      b_col_reg      | Flip-flop |  16   |  Y  | N  | N  | N  | N  | N  | N  |
+|      a_row_reg      | Flip-flop |  16   |  Y  | N  | N  | N  | N  | N  | N  |
+|      a_col_reg      | Flip-flop |  16   |  Y  | N  | N  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine MyDesign line 477 in file
+		'/mnt/ncsudrive/k/kgowris2/HW6/rtl/dut.sv'.
+===================================================================================================
+|              Register Name              |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===================================================================================================
+| dut__tb__sram_result_write_enable_r_reg | Flip-flop |   1   |  N  | N  | N  | N  | N  | N  | N  |
+| dut__tb__sram_input_write_enable_r_reg  | Flip-flop |   1   |  N  | N  | N  | N  | N  | N  | N  |
+| dut__tb__sram_weight_write_enable_r_reg | Flip-flop |   1   |  N  | N  | N  | N  | N  | N  | N  |
+===================================================================================================
+
+Inferred memory devices in process
+	in routine MyDesign line 502 in file
+		'/mnt/ncsudrive/k/kgowris2/HW6/rtl/dut.sv'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|      accum_reg      | Flip-flop |  32   |  Y  | N  | N  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine MyDesign line 521 in file
+		'/mnt/ncsudrive/k/kgowris2/HW6/rtl/dut.sv'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|  elem_counter_reg   | Flip-flop |  32   |  Y  | N  | N  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine MyDesign line 535 in file
+		'/mnt/ncsudrive/k/kgowris2/HW6/rtl/dut.sv'.
+====================================================================================================
+|              Register Name               |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+====================================================================================================
+| dut__tb__sram_result_write_address_r_reg | Flip-flop |  16   |  Y  | N  | N  | N  | N  | N  | N  |
+====================================================================================================
+
+Inferred memory devices in process
+	in routine MyDesign line 551 in file
+		'/mnt/ncsudrive/k/kgowris2/HW6/rtl/dut.sv'.
+=================================================================================================
+|             Register Name             |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+=================================================================================================
+| dut__tb__sram_result_write_data_r_reg | Flip-flop |  32   |  Y  | N  | N  | N  | N  | N  | N  |
+=================================================================================================
+
+Inferred memory devices in process
+	in routine MyDesign line 561 in file
+		'/mnt/ncsudrive/k/kgowris2/HW6/rtl/dut.sv'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|  b_col_counter_reg  | Flip-flop |  32   |  Y  | N  | N  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine MyDesign line 576 in file
+		'/mnt/ncsudrive/k/kgowris2/HW6/rtl/dut.sv'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|  a_row_counter_reg  | Flip-flop |  32   |  Y  | N  | N  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully.
+Current design is now '/mnt/ncsudrive/k/kgowris2/HW6/rtl/MyDesign.db:MyDesign'
+Loaded 2 designs.
+Current design is 'MyDesign'.
+MyDesign DW_fp_mac_inst
